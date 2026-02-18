@@ -1,0 +1,82 @@
+.footerSec {
+  background: #e5f2f0;
+  border-radius: 25px;
+  padding: 45px;
+  display: flex;
+  align-items: center;
+  gap: 40px;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.08);
+  margin-bottom: 40px;
+}
+
+.footerText {
+  max-width: 550px;
+}
+
+.footerText h2 {
+  font-size: 30px;
+  margin-bottom: 12px;
+}
+
+.footerText p {
+  color: #555;
+  margin-bottom: 20px;
+  line-height: 1.6;
+}
+
+/* FEATURES */
+.features {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 8px;
+  margin-bottom: 20px;
+  color: #444;
+}
+
+/* BUTTONS */
+.footerBtns {
+  display: flex;
+  gap: 15px;
+}
+
+.primaryBtn {
+  padding: 12px 22px;
+  border-radius: 12px;
+  border: none;
+  background: #5f9f98;
+  color: white;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.primaryBtn:hover {
+  background: #4a827c;
+  transform: translateY(-3px);
+}
+
+.secondaryBtn {
+  padding: 12px 22px;
+  border-radius: 12px;
+  border: 2px solid #5f9f98;
+  background: transparent;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.secondaryBtn:hover {
+  background: #5f9f98;
+  color: white;
+}
+
+/* IMAGE */
+.footerSec img {
+  width: 320px;
+  height: 240px;
+  object-fit: cover;
+  border-radius: 20px;
+  transition: 0.4s;
+}
+
+.footerSec img:hover {
+  transform: scale(1.05);
+}
